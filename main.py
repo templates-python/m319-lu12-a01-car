@@ -1,3 +1,6 @@
+"""Main program for the car exercise."""
+
+
 def main():
     """
     TODO short description
