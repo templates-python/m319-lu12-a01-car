@@ -1,8 +1,9 @@
-"""Module containing the class Car."""
+"""Provides the dataclass Car."""
 
 
 class Car:
     """
-    TODO short description
+    A car with brand, model and year of construction.
+
+    TODO: implement the class as a dataclass
     """
-    pass

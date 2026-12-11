@@ -1,11 +1,13 @@
-"""Main program for the car exercise."""
+"""Reads cars from the console and prints them."""
 
 
 def main():
     """
-    TODO short description
+    Reads brand, model and year of construction of several cars until an empty brand is entered.
+    Afterwards the year of construction, brand and model of each car are printed.
+    :return: None
     """
-    pass
+    # TODO: implement the function
 
 
 if __name__ == '__main__':

@@ -1,5 +1,4 @@
-"""Unit tests for the module main."""
-
+"""Unit tests for the program car."""
 
 import main
 from car import Car
@@ -7,16 +6,17 @@ from car import Car
 
 def test_class():
     """
-    Tests class.
+    The class Car stores brand, model and year of construction.
     """
     car = Car('Ford', 'Mustang', 1994)
     assert car.brand == 'Ford'
     assert car.model == 'Mustang'
     assert car.construction == 1994
 
+
 def test_one_car(monkeypatch, capsys):
     """
-    Tests one car.
+    One car is read and printed.
     """
     inputs = iter(['VW', 'Golf', '2015', ''])
     monkeypatch.setattr('builtins.input', lambda _: next(inputs))
@@ -24,9 +24,10 @@ def test_one_car(monkeypatch, capsys):
     captured = capsys.readouterr()
     assert captured.out == '2015\nVW\nGolf\n'
 
+
 def test_multiple_cars(monkeypatch, capsys):
     """
-    Tests multiple cars.
+    Several cars are read and printed in the order of input.
     """
     inputs = iter(['Ford', 'Mustang', '1994', 'VW', 'Golf', '2015', ''])
     monkeypatch.setattr('builtins.input', lambda _: next(inputs))
